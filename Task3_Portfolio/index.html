@@ -1,0 +1,241 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Portfolio | Web Developer</title>
+
+    <link rel="stylesheet" href="task3.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">MyPortfolio.</div>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button class="menu-btn" id="menuBtn">☰</button>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="home">
+
+        <div class="home-content">
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>Hi, I'm <span>Your Name</span></h1>
+
+            <h2>Frontend Developer</h2>
+
+            <p>
+                I am a passionate Computer Science student
+                interested in Web Development and Programming.
+                I love creating modern and user-friendly websites.
+            </p>
+
+            <div class="home-buttons">
+                <a href="#projects" class="btn">View My Work</a>
+                <a href="#contact" class="btn btn-outline">Contact Me</a>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-content">
+
+            <div class="about-image">
+                <div class="profile-circle">YN</div>
+            </div>
+
+            <div class="about-text">
+                <h3>Who Am I?</h3>
+
+                <p>
+                    Hello! I am a Computer Science student
+                    and an aspiring Frontend Developer.
+
+                    I have knowledge of HTML, CSS, JavaScript,
+                    Python and C++. I enjoy learning new
+                    technologies and building real-world projects.
+                </p>
+
+                <p>
+                    My goal is to become a skilled developer
+                    and create useful digital products.
+                </p>
+
+                <a href="resume.pdf" download class="btn">
+                    Download Resume
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills-section">
+
+        <h2 class="section-title">My Skills</h2>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+                <h3>HTML5</h3>
+                <p>Webpage Structure</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>CSS3</h3>
+                <p>Webpage Styling</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>JavaScript</h3>
+                <p>Interactive Websites</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Python</h3>
+                <p>Programming</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>C++</h3>
+                <p>Data Structures</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Git & GitHub</h3>
+                <p>Version Control</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+
+        <h2 class="section-title">My Projects</h2>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+                <div class="project-icon">🖼️</div>
+
+                <h3>Image Gallery</h3>
+
+                <p>
+                    A responsive image gallery with category
+                    filters, lightbox view and navigation.
+                </p>
+
+                <span>HTML | CSS | JavaScript</span>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">🧮</div>
+
+                <h3>Calculator</h3>
+
+                <p>
+                    A modern calculator that performs
+                    basic arithmetic operations with keyboard support.
+                </p>
+
+                <span>HTML | CSS | JavaScript</span>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">🤖</div>
+
+                <h3>Student Performance Predictor</h3>
+
+                <p>
+                    A machine learning project that predicts
+                    student performance using academic data.
+                </p>
+
+                <span>Python | Pandas | Scikit-learn</span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+
+        <h2 class="section-title">Contact Me</h2>
+
+        <p class="contact-intro">
+            Have a project or opportunity? Feel free to contact me.
+        </p>
+
+        <div class="contact-details">
+
+            <p>Email: yourname@gmail.com</p>
+
+            <p>GitHub: github.com/yourusername</p>
+
+            <p>LinkedIn: linkedin.com/in/yourusername</p>
+
+        </div>
+
+        <form id="contactForm">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Your Name"
+                required
+            >
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Your Email"
+                required
+            >
+
+            <textarea
+                id="message"
+                placeholder="Your Message"
+                required
+            ></textarea>
+
+            <button type="submit" class="btn">
+                Send Message
+            </button>
+
+        </form>
+
+        <p id="formStatus"></p>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 My Portfolio. All Rights Reserved.</p>
+    </footer>
+
+    <script src="task3.js"></script>
+
+</body>
+</html>
